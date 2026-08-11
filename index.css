@@ -1,0 +1,84 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+.fondopagina {
+	background-color: black;
+	opacity: 1;
+	background-image: url("TwitterLogo.jpg");
+	background-size: cover;
+	z-index: -1;
+}
+
+.encabezado, .menudecontenido  {
+	background-color:black;
+	width: 90%;
+	max-width: 1500px;
+	padding: 10px;
+	margin: 10px auto;
+	}	
+
+.encabezado {
+	
+	border-color: white;
+	border-width: 2px;
+	border-style: solid;
+}
+
+#logotexto {
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	gap: 100px;
+}
+
+
+#TITULOPRINCIPAL{
+	text-align: center;
+}
+
+.A {
+	color: white;
+	font-family: georgia, serif;
+}
+
+ .PRO {
+ 	color: black;
+	text-shadow: 2px 2px 4px white;
+
+ }
+
+ .menudecontenido ul {
+ 	list-style: none;
+ 	display: flex;
+ 	justify-content: flex-start;
+ 	align-items: center;
+	background-color: black;
+	padding: 0;
+	margin: 0;
+	gap: 10px;
+ }
+
+ .opcion {
+	display: flex;
+ 	text-decoration: none;
+ 	color: white;
+	border-bottom: none;
+ 	font-family: segoe ui, sans-serif;
+	font-weight: 550;
+ 	font-size: 15px;
+ 	padding: 10px 20px;
+	background-color: black;
+	border-radius: 20px;
+	cursor: pointer;
+ }
+
+ .opcion:hover {
+	background-color: #65676b;
+ 	transition: background-color 2s;
+ }
+
+
+
+	
